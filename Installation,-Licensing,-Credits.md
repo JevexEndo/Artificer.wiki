@@ -10,12 +10,12 @@ As mentioned above, [Artificer - Core](https://github.com/JevexEndo/Artificer/tr
 # Licensing
 Artificer is protected by the GNU General Public Use License. What does that mean? Well, in short:
 
-Anyone is freely allowed to use these datapacks in any project provided that I am credited.
-Anyone is freely allowed to make modifications to these datapacks.
-You are allowed to redistribute modified versions, however, I am not responsible for supporting those versions.
-If you redistribute a modified version, it is an "open source" project, just like Artificer.
-If you redistribute a modified version, you have to credit me.
-You cannot hold me liable for any damages done by using these datapacks.
+* Anyone is freely allowed to use these datapacks in any project provided that I am credited.
+* Anyone is freely allowed to make modifications to these datapacks.
+* You are allowed to redistribute modified versions, however, I am not responsible for supporting those versions.
+* If you redistribute a modified version, it is an "open source" project, just like Artificer.
+* If you redistribute a modified version, you have to credit me.
+* You cannot hold me liable for any damages done by using these datapacks.
 
 You can read the full legal license in the main page of this repository.
 
