@@ -120,7 +120,9 @@ The above settings are designed to interact as best as possible to allow for hig
 * Durability (True Damage / True Durability)
 * Keep Settings
 
-**Example** - Increase Max Durability and Fully Repair Item on Feet:
+### Examples
+
+**Example 1** - Increase Max Durability and Fully Repair Item on Feet:
 > **Starting Item:** Iron Boots [Durability:100, Max Durability:150]
 >
 > **Ending Item:** Iron Boots [Durability:200, Max Durability:200]
@@ -133,7 +135,7 @@ The above settings are designed to interact as best as possible to allow for hig
 >
 > `/function artificer_durability:custom/update_durability`
 
-**Example** - Set Selected Item Durability to 20 below Max:
+**Example 2** - Set Selected Item Durability to 20 below Max:
 > **Starting Item:** Iron Sword [Durability:70, Max Durability:100]
 >
 > **Ending Item:** Iron Sword [Durability:80, Max Durability:100]
@@ -148,7 +150,7 @@ The above settings are designed to interact as best as possible to allow for hig
 >
 > `/function artificer_durability:custom/update_durability`
 
-**Example** - Set Held Item to 80% Durability:
+**Example 3** - Set Held Item to 80% Durability:
 > **Starting Item:** Diamond Sword [Durability:1561, Max Durability:1561]
 >
 > **Ending Item:** Diamond Sword [Durability:1248, Max Durability:1561]
